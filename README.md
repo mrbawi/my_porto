@@ -16,3 +16,4 @@ See [`public/images/README.md`](public/images/README.md) for the profile photo a
 
 Project content lives in `src/data/projects.js`; skill lists and approach notes live in `src/data/skills.js`.
 # my_porto
+# my_porto
