@@ -1,12 +1,23 @@
 <template>
   <footer id="contact" class="footer">
-    <div class="page-shell footer-inner">
-      <div class="footer-top"><p class="eyebrow">05 / GET IN TOUCH</p><span class="footer-mark">✳</span></div>
-      <h2>LET’S BUILD<br><em>SOMETHING USEFUL.</em></h2>
-      <div class="footer-middle"><p>Punya ide atau ingin berkolaborasi?<br>Hubungi saya melalui email.</p><a class="email-cta" href="mailto:ilhm282@gmail.com">ILHM282@GMAIL.COM <span>↗</span></a></div>
-      <div class="contact-grid"><a href="mailto:ilhm282@gmail.com"><span class="eyebrow">EMAIL</span><span>ilhm282@gmail.com <b>↗</b></span></a><a href="https://github.com/mrbawi" target="_blank" rel="noreferrer"><span class="eyebrow">GITHUB</span><span>github.com/mrbawi <b>↗</b></span></a><div><span class="eyebrow">LOKASI</span><span>Bandung, Indonesia</span></div></div>
-      <div class="footer-bottom"><span>MUHAMAD ILHAM · DEVELOPER PORTFOLIO</span><a href="#home">KEMBALI KE ATAS ↑</a><span>DIBUAT DENGAN RASA INGIN TAHU</span></div>
-    </div>
+    <div class="contact-grid">
+  <a href="mailto:ilhm282@gmail.com">
+    <span class="eyebrow">EMAIL</span>
+    <span>ilhm282@gmail.com <b>↗</b></span>
+  </a>
+  <a href="https://github.com/mrbawi" target="_blank" rel="noreferrer">
+    <span class="eyebrow">GITHUB</span>
+    <span>github.com/mrbawi <b>↗</b></span>
+  </a>
+  <a href="https://instagram.com/mhmdhamm_26" target="_blank" rel="noreferrer">
+    <span class="eyebrow">INSTAGRAM</span>
+    <span>@mhmdhamm_26 <b>↗</b></span>
+  </a>
+  <div>
+    <span class="eyebrow">LOKASI</span>
+    <span>Bandung, Indonesia</span>
+  </div>
+</div>
   </footer>
 </template>
 <style scoped>
