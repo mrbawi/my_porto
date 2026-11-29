@@ -11,6 +11,6 @@ export const projects = [
     duration: '2 minggu',
     status: 'Dalam pengembangan',
     github: 'https://github.com/mrbawi/mobile_pendaki_nusantara.git',
-    preview: '/images/pendaki-preview-1.png',
+    preview: '/images/pendaki-nusantara-preview.png',
   },
 ]
